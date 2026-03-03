@@ -40,6 +40,7 @@ None
 - 2026-03-03: Target: Black travelers (niche focus)
 - 2026-03-03: Full build, not MVP
 - 2026-03-03: Auth: Convex Auth (native, not third-party)
+- 2026-03-03: Hosting: Hostinger VPS (not Vercel)
 
 ## Next Action
 

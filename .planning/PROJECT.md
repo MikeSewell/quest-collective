@@ -33,7 +33,7 @@ A community-driven travel platform built by and for Black travelers. Quest Colle
 - **Backend:** ConvexDB (real-time, serverless)
 - **Maps:** Mapbox GL JS
 - **Auth:** Convex Auth (built-in, email + Google + Apple)
-- **Hosting:** Vercel
+- **Hosting:** Hostinger VPS
 - **Storage:** Convex file storage (images)
 
 ### Why Convex Auth?

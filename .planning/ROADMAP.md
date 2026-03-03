@@ -204,5 +204,6 @@
 - SEO meta tags
 - Analytics integration
 - Landing page
-- Deploy to Vercel
+- Deploy to Hostinger VPS
 - Domain setup
+- Nginx/reverse proxy config
