@@ -41,6 +41,7 @@ None
 - 2026-03-03: Full build, not MVP
 - 2026-03-03: Auth: Convex Auth (native, not third-party)
 - 2026-03-03: Hosting: Hostinger VPS (not Vercel)
+- 2026-03-03: Git branching: milestone only (1.0 → 2.0), not per phase
 
 ## Next Action
 

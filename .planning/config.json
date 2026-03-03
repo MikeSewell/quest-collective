@@ -14,7 +14,7 @@
     "unify": true
   },
   "git": {
-    "branching": "phase"
+    "branching": "milestone"
   },
   "parallel": {
     "max_subagents": 4
