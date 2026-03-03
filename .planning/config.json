@@ -1,0 +1,22 @@
+{
+  "mode": "interactive",
+  "depth": "comprehensive",
+  "profile": "balanced",
+  "execution": "parallel",
+  "planning": {
+    "commit_docs": true
+  },
+  "workflow": {
+    "research": true,
+    "plan_check": true,
+    "verifier": true,
+    "nyquist": true,
+    "unify": true
+  },
+  "git": {
+    "branching": "phase"
+  },
+  "parallel": {
+    "max_subagents": 4
+  }
+}
